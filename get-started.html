@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started | SecureCare Cyber</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="SecureCare Cyber Logo" class="logo-img">
+                    <span>SecureCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#testimonials">Testimonials</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="nav-btns">
+                    <a href="#" class="btn btn-outline">Login</a>
+                    <a href="#" class="btn">Sign Up</a>
+                </div>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <div class="breadcrumb-content">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Get Started</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Started Form Section -->
+    <section class="get-started-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h1>Get Started with SecureCare</h1>
+                    <p>Fill out the form below and our cybersecurity experts will contact you within 24 hours to discuss your healthcare security needs.</p>
+                </div>
+
+                <form id="getStartedForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organization">Organization Name *</label>
+                        <input type="text" id="organization" name="organization" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organizationType">Organization Type *</label>
+                        <select id="organizationType" name="organizationType" required>
+                            <option value="">Select Organization Type</option>
+                            <option value="hospital">Hospital</option>
+                            <option value="clinic">Clinic</option>
+                            <option value="insurance">Insurance Provider</option>
+                            <option value="pharmacy">Pharmacy</option>
+                            <option value="laboratory">Medical Laboratory</option>
+                            <option value="other">Other Healthcare Provider</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="employees">Number of Employees</label>
+                        <select id="employees" name="employees">
+                            <option value="">Select Range</option>
+                            <option value="1-10">1-10</option>
+                            <option value="11-50">11-50</option>
+                            <option value="51-200">51-200</option>
+                            <option value="201-500">201-500</option>
+                            <option value="501-1000">501-1000</option>
+                            <option value="1000+">1000+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Services of Interest *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="data-protection">
+                                <span class="checkmark"></span>
+                                Data Protection and Compliance
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="network-security">
+                                <span class="checkmark"></span>
+                                Network Security & Zero Trust
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="endpoint-security">
+                                <span class="checkmark"></span>
+                                Endpoint & Medical IoT Security
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="incident-response">
+                                <span class="checkmark"></span>
+                                Incident Response & Training
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="services" value="security-assessment">
+                                <span class="checkmark"></span>
+                                Security Assessment
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="currentSecurity">Current Security Status</label>
+                        <select id="currentSecurity" name="currentSecurity">
+                            <option value="">Select Current Status</option>
+                            <option value="none">No Formal Security Program</option>
+                            <option value="basic">Basic Security Measures</option>
+                            <option value="moderate">Moderate Security Program</option>
+                            <option value="advanced">Advanced Security Infrastructure</option>
+                            <option value="unknown">Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Estimated Budget</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select Budget Range</option>
+                            <option value="under-10k">Under €10,000</option>
+                            <option value="10k-25k">€10,000 - €25,000</option>
+                            <option value="25k-50k">€25,000 - €50,000</option>
+                            <option value="50k-100k">€50,000 - €100,000</option>
+                            <option value="100k+">€100,000+</option>
+                            <option value="not-sure">Not Sure Yet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Specific Security Concerns or Requirements</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Please describe your current security challenges, compliance requirements, or specific concerns..."></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="timeline">Preferred Timeline</label>
+                        <select id="timeline" name="timeline">
+                            <option value="">Select Timeline</option>
+                            <option value="immediate">Immediately (within 30 days)</option>
+                            <option value="1-3months">1-3 months</option>
+                            <option value="3-6months">3-6 months</option>
+                            <option value="6-12months">6-12 months</option>
+                            <option value="exploring">Just exploring options</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" required>
+                            <span class="checkmark"></span>
+                            I agree to receive communications from SecureCare about cybersecurity services and updates. *
+                        </label>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="privacy" required>
+                            <span class="checkmark"></span>
+                            I have read and agree to the <a href="#" style="color: var(--primary);">Privacy Policy</a> and <a href="#" style="color: var(--primary);">Terms of Service</a>. *
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-full">Submit Your Request</button>
+                </form>
+            </div>
+
+            <div class="form-sidebar">
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-clock"></i> Quick Response</h3>
+                    <p>We'll contact you within 24 hours to discuss your needs and schedule a consultation.</p>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-user-shield"></i> Expert Consultation</h3>
+                    <p>Get a free security assessment and personalized recommendations from our healthcare cybersecurity experts.</p>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-tasks"></i> No Obligation</h3>
+                    <p>This initial consultation is completely free with no obligation to purchase our services.</p>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-headset"></i> Ongoing Support</h3>
+                    <p>Our team provides continuous support and monitoring to ensure your healthcare data remains protected.</p>
+                </div>
+
+                <div class="contact-info">
+                    <h4>Prefer to talk directly?</h4>
+                    <p><i class="fas fa-phone"></i> <strong>(021) 432 6100</strong></p>
+                    <p><i class="fas fa-envelope"></i> <strong>info@SecureCare.ie</strong></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rossa Ave, Bishopstown, Cork, Ireland</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal (hidden by default) -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Thank You!</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Your request has been submitted successfully!</h3>
+                <p>Our cybersecurity expert will contact you within 24 hours to discuss your healthcare security needs and schedule a free consultation.</p>
+                <p>In the meantime, you can explore our <a href="index.html#services">services</a> or read our <a href="#">FAQ</a>.</p>
+                <a href="index.html" class="btn">Return to Homepage</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo"><i class="fas fa-shield-alt"></i>SecureCare</div>
+                    <p>Protecting health data in the digital age with advanced cybersecurity solutions tailored for healthcare organizations and patients.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#testimonials">Testimonials</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rossa Ave, Bishopstown, Cork, Ireland. T12 P928</p>
+                    <p><i class="fas fa-phone"></i> (021) 432 6100</p>
+                    <p><i class="fas fa-envelope"></i> info@SecureCare.ie</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SecureCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Form handling and modal functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('getStartedForm');
+            const modal = document.getElementById('successModal');
+            const closeBtn = document.querySelector('.close');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Show success modal
+                modal.style.display = 'block';
+                // You can add AJAX form submission here
+            });
+
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+
+            window.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+
+            // Add real-time validation
+            const inputs = form.querySelectorAll('input, select, textarea');
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    if (!this.checkValidity()) {
+                        this.classList.add('invalid');
+                    } else {
+                        this.classList.remove('invalid');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
